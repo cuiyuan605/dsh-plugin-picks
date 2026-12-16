@@ -351,6 +351,85 @@
         }
       ],
       "icon": "icons/dsh-remote-files.svg"
+    },
+    {
+      "name": "dsh-recent-conversations",
+      "title": {
+        "en": "Recent Conversations",
+        "zh": "最近对话"
+      },
+      "description": {
+        "en": "Lists recently active conversations above the Workspaces section; Load more reveals 5 more, and collapsing then expanding resets to the latest 5.",
+        "zh": "在左侧工作区上方列出最近操作的对话，每次点击「加载更多」再显示 5 个；收起后再展开会重置为最近 5 个。"
+      },
+      "icon": "icons/dsh-recent-conversations.svg",
+      "author": "cuiyuan605",
+      "homepage": "https://github.com/cuiyuan605/dsh-plugin-picks/tree/main/plugins/dsh-recent-conversations",
+      "repository": {
+        "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+        "directory": "plugins/dsh-recent-conversations"
+      },
+      "keywords": [
+        "recent",
+        "conversations",
+        "sessions",
+        "sidebar"
+      ],
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1797412944,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+            "commit": "04cf21f7dbc6cf968222e2d2eeca6e85d8a76064",
+            "path": "plugins/dsh-recent-conversations"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-smart-avatar",
+      "title": {
+        "en": "My Smart Avatar",
+        "zh": "我的智能分身"
+      },
+      "description": {
+        "en": "Records DSH work, turns approval and reply habits into rules you confirm, and decomposes your tasks into steps dispatched to project sessions in managed mode. Summaries, rule suggestions and task plans use the current DSH default model, which consumes model quota and sends the relevant excerpts to that model.",
+        "zh": "记录你在 DSH 里的工作，把你的回复与审批习惯提炼成需要你确认的规则；你可以直接交代今天的任务，分身在托管模式下自动拆解并派发到项目会话中执行。总结、规则建议和任务拆解使用当前 DSH 默认模型，会消耗模型配额，并把相关记录摘要发送给该模型。"
+      },
+      "icon": "icons/dsh-smart-avatar.svg",
+      "author": "cuiyuan605",
+      "homepage": "https://github.com/cuiyuan605/dsh-plugin-picks/tree/main/plugins/dsh-smart-avatar",
+      "repository": {
+        "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+        "directory": "plugins/dsh-smart-avatar"
+      },
+      "keywords": [
+        "smart-avatar",
+        "assistant",
+        "tasks",
+        "habits",
+        "approval"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797412944,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+            "commit": "04cf21f7dbc6cf968222e2d2eeca6e85d8a76064",
+            "path": "plugins/dsh-smart-avatar"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+          }
+        }
+      ]
     }
   ]
 }
