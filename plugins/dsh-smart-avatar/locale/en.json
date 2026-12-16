@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "My Smart Avatar",
+    "description": "Records DSH work, turns approval and reply habits into rules you confirm, and decomposes your tasks into steps dispatched to project sessions in managed mode. Summaries, rule suggestions and task plans use the current DSH default model, which consumes model quota and sends the relevant excerpts to that model."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recent Conversations",
+    "description": "Lists recently active conversations above the Workspaces section; Load more reveals 5 more, and collapsing then expanding resets to the latest 5."
+  }
+}

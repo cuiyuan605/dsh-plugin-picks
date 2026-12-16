@@ -1,0 +1,52 @@
+{
+  "name": "dsh-recent-conversations",
+  "version": "0.1.4",
+  "description": "Recent conversations list above the Workspaces section in DSH's sidebar, with load-more pagination.",
+  "type": "module",
+  "license": "MIT",
+  "author": "cuiyuan605",
+  "homepage": "https://github.com/cuiyuan605/dsh-plugin-picks/tree/main/plugins/dsh-recent-conversations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cuiyuan605/dsh-plugin-picks.git",
+    "directory": "plugins/dsh-recent-conversations"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "recent",
+    "sessions",
+    "sidebar"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

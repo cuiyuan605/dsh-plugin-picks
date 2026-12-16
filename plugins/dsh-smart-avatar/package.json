@@ -1,0 +1,47 @@
+{
+  "name": "dsh-smart-avatar",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "我的智能分身：记录 DSH 工作行为、学习可确认的习惯规则，并把今天交代的任务拆解、派发到项目会话中托管执行。",
+  "license": "MIT",
+  "author": "cuiyuan605",
+  "homepage": "https://github.com/cuiyuan605/dsh-plugin-picks/tree/main/plugins/dsh-smart-avatar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cuiyuan605/dsh-plugin-picks.git",
+    "directory": "plugins/dsh-smart-avatar"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
