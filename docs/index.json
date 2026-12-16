@@ -171,6 +171,19 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.3.0-0"
           }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1797414673,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+            "commit": "dcaf17b28df920815822ef0fb292d3096f8a8861",
+            "path": "plugins/dsh-message-box"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.4.0-0"
+          }
         }
       ]
     },
@@ -225,9 +238,36 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.3.0-0"
           }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1797414673,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+            "commit": "dcaf17b28df920815822ef0fb292d3096f8a8861",
+            "path": "plugins/dsh-remote-assist"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
         }
       ],
-      "icon": "icons/dsh-remote-assist.svg"
+      "icon": "icons/dsh-remote-assist.svg",
+      "homepage": "https://github.com/cuiyuan605/dsh-plugin-picks/tree/main/plugins/dsh-remote-assist",
+      "repository": {
+        "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+        "directory": "plugins/dsh-remote-assist"
+      },
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "remote-assist",
+        "remote-control",
+        "lan",
+        "websocket"
+      ]
     },
     {
       "name": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
