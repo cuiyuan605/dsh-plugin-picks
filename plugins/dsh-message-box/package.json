@@ -1,0 +1,53 @@
+{
+  "name": "dsh-message-box",
+  "version": "1.1.0",
+  "description": "Message box for DeepSeek Harness: finished-conversation and pending-approval notifications with jump-to-conversation and inline approval.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/cuiyuan605/dsh-message-box",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cuiyuan605/dsh-message-box.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "message-box",
+    "notifications",
+    "approval",
+    "inbox"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.2 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "widget/widget.ps1",
+    "widget/whale.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}
