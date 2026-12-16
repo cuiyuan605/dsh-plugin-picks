@@ -1,0 +1,51 @@
+{
+  "name": "dsh-boot-splash-liangwufeng",
+  "version": "1.0.0",
+  "description": "梁武峰启动动画：约 3 秒的 DeepSeek Harness 启动开屏；bensonalexander 原项目的 DSH 插件市场 bundle 包装版。",
+  "type": "module",
+  "license": "MIT",
+  "author": "bensonalexander",
+  "homepage": "https://github.com/bensonalexander/dsh-boot-splash-liangwufeng",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bensonalexander/dsh-boot-splash-liangwufeng.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "boot-splash",
+    "splash",
+    "startup",
+    "liangwufeng"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.png",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "splash.css",
+    "splash.html",
+    "splash.js",
+    "portrait.webp",
+    "icon.png",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "ORIGINAL-README.md",
+    "ORIGINAL-README.zh.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
