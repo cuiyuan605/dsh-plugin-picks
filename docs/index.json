@@ -440,6 +440,46 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-boot-splash-liangwufeng",
+      "title": {
+        "en": "Liang Wufeng Boot Splash",
+        "zh": "梁武峰开屏动画"
+      },
+      "description": {
+        "en": "A ~3-second DeepSeek Harness boot splash with portrait, letter-by-letter title and light sweep; market bundle packaging of bensonalexander's project.",
+        "zh": "约 3 秒的 DeepSeek Harness 启动开屏：人像、逐字标题与光扫；由 bensonalexander 原项目打包为插件市场 bundle。"
+      },
+      "icon": "icons/dsh-boot-splash-liangwufeng.png",
+      "author": "bensonalexander",
+      "homepage": "https://github.com/bensonalexander/dsh-boot-splash-liangwufeng",
+      "repository": {
+        "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+        "directory": "plugins/dsh-boot-splash-liangwufeng"
+      },
+      "keywords": [
+        "boot-splash",
+        "splash",
+        "startup",
+        "liangwufeng",
+        "theme"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797414242,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cuiyuan605/dsh-plugin-picks",
+            "commit": "c6ff1c9ac1992f89f533ba9868181d12e1638c60",
+            "path": "plugins/dsh-boot-splash-liangwufeng"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        }
+      ]
     }
   ]
 }
